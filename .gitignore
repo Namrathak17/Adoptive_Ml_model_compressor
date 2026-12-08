@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv/
+env/
+*.egg-info/
+.pytest_cache/
+
+# Node / Frontend
+node_modules/
+frontend/node_modules/
+frontend/.vite/
+npm-debug.log*
+
+# Runtime storage & extracted models
+backend/storage/
+backend/tests/multiformat_tmp/
+backend/tests/pipeline_e2e_workspace/
+backend/tests/verify_artifacts/
+latest_compressed_model/
+extracted_model/
+
+# OS & IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
